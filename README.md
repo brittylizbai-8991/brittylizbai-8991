@@ -15,7 +15,7 @@ I'm building a career in **cybersecurity and coding**. I enjoy learning how syst
 |---|---|---|
 | **Ctrl+Alt+Decaf** – coffee shop ordering app | Python, Agile planning, UML, test plans, Git/GitHub (earned 100%) | [Ctrl-Alt-Decaf](https://github.com/brittylizbai-8991/Ctrl-Alt-Decaf) |
 | **pfSense Virtual Firewall Lab** | Virtualization, firewall rules, DHCP, log monitoring | [pfSense lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/pfsense-virtual-firewall-lab) |
-| **Healthcare Virtualization Migration Plan** | VMware vSphere design, high availability, HIPAA safeguards |
+| **Healthcare Virtualization Migration Plan** | VMware vSphere design, high availability, HIPAA safeguards (earned 100%) | [Healthcare plan](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/healthcare-virtualization-migration-plan) |
 | **Virtualized Network (VirtualBox NAT)** | VM networking, NAT, ICMP testing (earned 100%) | [VirtualBox lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/virtualbox-nat-network-lab) |
 | **StayWell Student Accommodation (SQL / ER design)** | Database design, ER diagrams, primary/foreign keys | 
 | **VMware Workstation Pro Setup** | Hypervisor installation, VM creation, troubleshooting |  [VMware lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/vmware-workstation-lab) |
