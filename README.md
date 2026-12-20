@@ -17,7 +17,7 @@ I'm building a career in **cybersecurity and coding**. I enjoy learning how syst
 | **pfSense Virtual Firewall Lab** | Virtualization, firewall rules, DHCP, log monitoring | [pfSense lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/pfsense-virtual-firewall-lab) |
 | **Healthcare Virtualization Migration Plan** | VMware vSphere design, high availability, HIPAA safeguards (earned 100%) | [Healthcare plan](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/healthcare-virtualization-migration-plan) |
 | **Virtualized Network (VirtualBox NAT)** | VM networking, NAT, ICMP testing (earned 100%) | [VirtualBox lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/virtualbox-nat-network-lab) |
-| **StayWell Student Accommodation (SQL / ER design)** | Database design, ER diagrams, primary/foreign keys | 
+| **StayWell Student Accommodation (SQL / ER design)** | Database design, ER diagrams, primary/foreign keys, MySQL | [StayWell project](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/sql-staywell-student-accommodation) |
 | **VMware Workstation Pro Setup** | Hypervisor installation, VM creation, troubleshooting |  [VMware lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/vmware-workstation-lab) |
 | **Public WiFi Attacks: Research & Presentation** | MITM, evil twin, packet sniffing, defenses | [WiFi presentation](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/public-wifi-attacks-presentation) |
 | **OverTheWire Bandit write-up** | Linux command line, SSH, file permissions |
