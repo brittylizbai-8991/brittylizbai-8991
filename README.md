@@ -20,7 +20,7 @@ I'm building a career in **cybersecurity and coding**. I enjoy learning how syst
 | **StayWell Student Accommodation (SQL / ER design)** | Database design, ER diagrams, primary/foreign keys, MySQL | [StayWell project](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/sql-staywell-student-accommodation) |
 | **VMware Workstation Pro Setup** | Hypervisor installation, VM creation, troubleshooting |  [VMware lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/vmware-workstation-lab) |
 | **Public WiFi Attacks: Research & Presentation** | MITM, evil twin, packet sniffing, defenses | [WiFi presentation](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/public-wifi-attacks-presentation) |
-| **OverTheWire Bandit write-up** | Linux command line, SSH, file permissions |
+| **OverTheWire Bandit write-up** | Linux command line, SSH, file permissions | [Bandit write-up](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/overthewire-bandit) |
 
 ## 🛠️ Skills
 | Area | Tools & Concepts |
