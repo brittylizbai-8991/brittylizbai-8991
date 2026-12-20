@@ -1,12 +1,12 @@
 ## Hi, I'm Brittany 👋
 
-**Cybersecurity & Coding student** | Networking • Python • Ethical Hacking
-| Craven Community College | 4.0 GPA | Phi Theta Kappa Honor Society
+**Cybersecurity & Coding student** | Networking • Python • Ethical Hacking |  
+Craven Community College | 4.0 GPA | Phi Theta Kappa Honor Society
 
 I'm building a career in **cybersecurity and coding**. I enjoy learning how systems work, how they break, and how to defend them, and I'm especially curious about ethical hacking. Before IT, I worked in healthcare and office settings, where I did hands-on technical support. That experience taught me to stay calm under pressure and explain technical problems clearly. It also gave me a real-world view of why protecting sensitive data matters.
 
 ## 🔭 What I'm working on
-- Earning industry certifications alongside my Cybersecurity & Coding associate degree:: **CompTIA Security+, CompTIA Linux+, AWS Certified Cloud Practitioner, PCEP (Python), INE eJPT**
+- Earning industry certifications alongside my Cybersecurity & Coding associate degree: **CompTIA Security+, CompTIA Linux+, AWS Certified Cloud Practitioner, PCEP (Python), INE eJPT**
 - Practicing hands-on security skills with **OverTheWire (Bandit), Hack the Box, freeCodeCamp, and PortSwigger Web Security Academy** 
 - Strengthening my **Python, SQL, PowerShell, and BASH** through class projects
 
@@ -33,6 +33,6 @@ I'm building a career in **cybersecurity and coding**. I enjoy learning how syst
 
 ## 📫 Let's connect
 - LinkedIn: [linkedin.com/in/brittany-tommasone-b92662331](https://linkedin.com/in/brittany-tommasone-b92662331)
-- Personal: [brittyliz1217@hotmail.com]
+- Personal: brittyliz1217@hotmail.com
 
 <sub>All projects are coursework or self-study done in isolated lab environments I own or was assigned.</sub>
