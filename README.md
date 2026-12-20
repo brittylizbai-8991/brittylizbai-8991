@@ -18,6 +18,7 @@ I'm building a career in **cybersecurity and coding**. I enjoy learning how syst
 | **Healthcare Virtualization Migration Plan** | VMware vSphere design, high availability, HIPAA safeguards |
 | **Virtualized Network (VirtualBox NAT)** | VM networking, NAT, ICMP testing (earned 100%) | [VirtualBox lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/virtualbox-nat-network-lab) |
 | **StayWell Student Accommodation (SQL / ER design)** | Database design, ER diagrams, primary/foreign keys | 
+| **VMware Workstation Pro Setup** | Hypervisor installation, VM creation, troubleshooting |  [VMware lab](https://github.com/brittylizbai-8991/IT-Cybersecurity-Labs/tree/main/vmware-workstation-lab) |
 | **Public WiFi Attacks: Research & Presentation** | MITM, evil twin, packet sniffing, defenses | 
 | **OverTheWire Bandit write-up** | Linux command line, SSH, file permissions |
 
